@@ -2,9 +2,9 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["WLD755CCNL.com.aryan-sgupta.orbit"],
+        "appIDs": ["WLD755CCNL.com.aryan-sgupta.orbit", "WLD755CCNL.com.aryan-sgupta.orbit.dev"],
         "components": [
-          { "/": "/orbit/plaid/*", "comment": "Return from Plaid OAuth (Robinhood) to the Orbit app" }
+          { "/": "/orbit/plaid/*", "comment": "Return from Plaid OAuth to Orbit, and to Orbit Dev in the Plaid sandbox" }
         ]
       }
     ]
